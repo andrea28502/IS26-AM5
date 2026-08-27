@@ -51,7 +51,7 @@ public class CLIView extends View {
      * @param players      The initial list of players and their starting resources.
      */
     @Override
-    public void onGameStarted(BoardDTO initialBoard, List<PlayerDTO> players) {
+    public synchronized void onGameStarted(BoardDTO initialBoard, List<PlayerDTO> players) {
         this.cachedPlayers = players;
         supp.printSeparator();
         System.out.println("🎮 LA PARTITA È INIZIATA!");
@@ -65,7 +65,7 @@ public class CLIView extends View {
      * @param count The updated total number of players currently in the lobby.
      */
     @Override
-    public void onPlayerCountChanged(int count) {
+    public synchronized void onPlayerCountChanged(int count) {
         supp.printSeparator();
         System.out.println("📢 LOBBY: Un giocatore si è unito! Ora siamo in " + count);
         System.out.println("In attesa degli altri giocatori...");
@@ -80,7 +80,7 @@ public class CLIView extends View {
      * @param players The updated list of players.
      */
     @Override
-    public void onBoardUpdated(BoardDTO board, List<PlayerDTO> players) {
+    public synchronized void onBoardUpdated(BoardDTO board, List<PlayerDTO> players) {
         this.cachedPlayers = players;
         supp.printSeparator();
         System.out.println("🔄 Aggiornamento Plancia:");
@@ -98,7 +98,7 @@ public class CLIView extends View {
      * @param players     The current state of all players.
      */
     @Override
-    public void onRoundChanged(int roundNumber, BoardDTO newBoard, List<PlayerDTO> players) {
+    public synchronized void onRoundChanged(int roundNumber, BoardDTO newBoard, List<PlayerDTO> players) {
         this.cachedPlayers = players;
         supp.printSeparator();
         System.out.println("⏳ INIZIA L'ERA: " + roundNumber);
@@ -112,7 +112,7 @@ public class CLIView extends View {
      * Prints instructions on how to formulate the command.
      */
     @Override
-    public void onTotemTurn() {
+    public synchronized void onTotemTurn() {
         supp.printSeparator();
         System.out.println("▶️ È IL TUO TURNO! [Fase Totem]");
         System.out.println("Se vuoi un refresh delle regole scrivi 'help', invece se vuoi guardare le carte avversarie scrivi 'stats <nickname>'");
@@ -124,7 +124,7 @@ public class CLIView extends View {
      * Prints instructions on how to format the multiple selections required for the draft.
      */
     @Override
-    public void onDraftTurn() {
+    public synchronized void onDraftTurn() {
         supp.printSeparator();
         System.out.println("▶️ È IL TUO TURNO! [Fase Draft]");
         System.out.println("se vuoi un refresh delle regole scrivi 'help'");
@@ -137,7 +137,7 @@ public class CLIView extends View {
      * @param message The detailed error message to display to the user.
      */
     @Override
-    public void showErrorMessage(String message) {
+    public synchronized void showErrorMessage(String message) {
         System.out.println("\n❌ ERRORE IMPOSSIBILE PROCEDERE: " + message);
     }
 
@@ -148,7 +148,7 @@ public class CLIView extends View {
      * @param finalRankings A list of players sorted by their final score.
      */
     @Override
-    public void onGameOver(List<PlayerDTO> finalRankings) {
+    public synchronized void onGameOver(List<PlayerDTO> finalRankings) {
         supp.printSeparator();
         System.out.println("🏆 PARTITA TERMINATA! CLASSIFICA FINALE 🏆");
         supp.printLeaderboard(finalRankings);
@@ -159,7 +159,7 @@ public class CLIView extends View {
      * Displays the help box containing the game rules and valid commands.
      * Called when the user inputs the 'help' command.
      */
-    public void printHelpBox() {
+    public synchronized void printHelpBox() {
         supp.printHelpBox();
     }
 
@@ -169,7 +169,7 @@ public class CLIView extends View {
      *
      * @param targetName The username of the player to inspect.
      */
-    public void printPlayerStats(String targetName) {
+    public synchronized void printPlayerStats(String targetName) {
         supp.printPlayerStats(targetName, this.cachedPlayers);
     }
 
