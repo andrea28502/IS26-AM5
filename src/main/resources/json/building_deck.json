@@ -1,0 +1,26 @@
+[
+  { "id": "97", "era": "1", "cost": 4, "prestigePoint": 4, "effectId": 1 },
+  { "id": "98", "era": "1", "cost": 5, "prestigePoint": 3, "effectId": 2 },
+  { "id": "99", "era": "1", "cost": 5, "prestigePoint": 2, "effectId": 3 },
+  { "id": "100", "era": "1", "cost": 3, "prestigePoint": 4, "effectId": 4 },
+  { "id": "101", "era": "1", "cost": 4, "prestigePoint": 3, "effectId": 5 },
+  { "id": "102", "era": "1", "cost": 3, "prestigePoint": 3, "effectId": 6 },
+
+  { "id": "103", "era": "2", "cost": 5, "prestigePoint": 6, "effectId": 7 },
+  { "id": "104", "era": "2", "cost": 6, "prestigePoint": 4, "effectId": 8 },
+  { "id": "105", "era": "2", "cost": 5, "prestigePoint": 6, "effectId": 9 },
+  { "id": "106", "era": "2", "cost": 7, "prestigePoint": 0, "effectId": 10 },
+  { "id": "107", "era": "2", "cost": 7, "prestigePoint": 4, "effectId": 11 },
+  { "id": "108", "era": "2", "cost": 6, "prestigePoint": 4, "effectId": 12 },
+  { "id": "109", "era": "2", "cost": 7, "prestigePoint": 2, "effectId": 13 },
+
+  { "id": "110", "era": "3", "cost": 9, "prestigePoint": 3, "effectId": 14 },
+  { "id": "111", "era": "3", "cost": 6, "prestigePoint": 3, "effectId": 15 },
+  { "id": "112", "era": "3", "cost": 10, "prestigePoint": 25, "effectId": 16 },
+  { "id": "113", "era": "3", "cost": 7, "prestigePoint": 6, "effectId": 17 },
+  { "id": "114", "era": "3", "cost": 7, "prestigePoint": 4, "effectId": 18 },
+  { "id": "115", "era": "3", "cost": 7, "prestigePoint": 4, "effectId": 19 },
+  { "id": "116", "era": "3", "cost": 8, "prestigePoint": 8, "effectId": 20 },
+  { "id": "117", "era": "3", "cost": 6, "prestigePoint": 6, "effectId": 21 }
+]
+

@@ -1,0 +1,14 @@
+[
+  { "id": 85, "era": "1", "event": "SUSTENANCE", "priority": -1 },
+  { "id": 86, "era": "1", "event": "HUNTING", "priority": 0 },
+  { "id": 87, "era": "1", "event": "RITUAL", "priority": 0 },
+
+  { "id": 89, "era": "2", "event": "HUNTING", "priority": 0 },
+  { "id": 91, "era": "2", "event": "RITUAL", "priority": 0 },
+  { "id": 92, "era": "2", "event": "SUSTENANCE", "priority": -1 },
+
+  { "id": 93, "era": "3", "event": "HUNTING", "priority": 0 },
+
+  { "id": 95, "era": "4", "event": "RITUAL", "priority": 0 },
+  { "id": 96, "era": "4", "event": "SUSTENANCE", "priority": -1 }
+]

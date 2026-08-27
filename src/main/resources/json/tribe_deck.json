@@ -1,0 +1,44 @@
+[
+
+  { "era": "1", "icons": ["HUNTERICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 1},
+  { "era": "1", "icons": ["HUNTERICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 2},
+  { "era": "1", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 3},
+
+  { "era": "1", "icons": [], "minPlayer": 2, "prestigePoint": 3, "characterType": "BUILDER", "discount": -1, "id": 6},
+  { "era": "1", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "BUILDER", "discount": -2, "id": 7},
+  { "era": "1", "icons": [], "minPlayer": 2, "prestigePoint": 2, "characterType": "BUILDER", "discount": -1, "id": 9},
+
+  { "era": "1", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "GATHERER", "discount": 0, "id": 10},
+  { "era": "1", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "GATHERER", "discount": 0, "id": 11},
+
+  { "era": "1", "icons": ["SHAMANICON", "SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 27},
+  { "era": "1", "icons": ["SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 28},
+
+  { "era": "2", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 30},
+  { "era": "2", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 31},
+  { "era": "2", "icons": ["HUNTERICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 33},
+
+  { "era": "2", "icons": [], "minPlayer": 2, "prestigePoint": 4, "characterType": "BUILDER", "discount": -1, "id": 36},
+  { "era": "2", "icons": [], "minPlayer": 2, "prestigePoint": 1, "characterType": "BUILDER", "discount": -2, "id": 37},
+  { "era": "2", "icons": [], "minPlayer": 2, "prestigePoint": 3, "characterType": "BUILDER", "discount": -2, "id": 39},
+
+  { "era": "2", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "GATHERER", "discount": 0, "id": 40},
+
+  { "era": "2", "icons": ["SHAMANICON", "SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 54},
+  { "era": "2", "icons": ["SHAMANICON", "SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 55},
+
+  { "era": "3", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 59},
+  { "era": "3", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 60},
+  { "era": "3", "icons": ["HUNTERICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "HUNTER", "discount": 0, "id": 61},
+
+  { "era": "3", "icons": [], "minPlayer": 2, "prestigePoint": 5, "characterType": "BUILDER", "discount": -1, "id": 62},
+  { "era": "3", "icons": [], "minPlayer": 2, "prestigePoint": 3, "characterType": "BUILDER", "discount": -2, "id": 63},
+  { "era": "3", "icons": [], "minPlayer": 2, "prestigePoint": 2, "characterType": "BUILDER", "discount": -2, "id": 65},
+
+  { "era": "3", "icons": [], "minPlayer": 2, "prestigePoint": 0, "characterType": "GATHERER", "discount": 0, "id": 68},
+
+  { "era": "3", "icons": ["SHAMANICON", "SHAMANICON", "SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 81},
+  { "era": "3", "icons": ["SHAMANICON", "SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 82},
+  { "era": "3", "icons": ["SHAMANICON", "SHAMANICON", "SHAMANICON"], "minPlayer": 2, "prestigePoint": 0, "characterType": "SHAMAN", "discount": 0, "id": 83}
+
+]

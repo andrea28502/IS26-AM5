@@ -1,0 +1,51 @@
+[
+  {
+    "tileLetter": "A",
+    "foodAmount": 3,
+    "cardsFromUpperRow": 0,
+    "cardsFromLowerRow": 0,
+    "minPlayersRequired": 5
+  },
+  {
+    "tileLetter": "B",
+    "foodAmount": 0,
+    "cardsFromUpperRow": 0,
+    "cardsFromLowerRow": 1,
+    "minPlayersRequired": 2
+  },
+  {
+    "tileLetter": "C",
+    "foodAmount": 0,
+    "cardsFromUpperRow": 1,
+    "cardsFromLowerRow": 0,
+    "minPlayersRequired": 2
+  },
+  {
+    "tileLetter": "D",
+    "foodAmount": 0,
+    "cardsFromUpperRow": 0,
+    "cardsFromLowerRow": 2,
+    "minPlayersRequired": 3
+  },
+  {
+    "tileLetter": "E",
+    "foodAmount": 0,
+    "cardsFromUpperRow": 1,
+    "cardsFromLowerRow": 1,
+    "minPlayersRequired": 2
+  },
+  {
+    "tileLetter": "F",
+    "foodAmount": 0,
+    "cardsFromUpperRow": 2,
+    "cardsFromLowerRow": 0,
+    "minPlayersRequired": 2
+  },
+  {
+    "tileLetter": "G",
+    "foodAmount": 0,
+    "cardsFromUpperRow": 2,
+    "cardsFromLowerRow": 1,
+    "minPlayersRequired": 4
+  }
+]

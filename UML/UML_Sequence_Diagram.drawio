@@ -1,0 +1,548 @@
+<mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Client (View/UI)" vertex="1">
+          <mxGeometry height="3092" width="35" x="50" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Client Network" vertex="1">
+          <mxGeometry height="3092" width="150" x="451" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Server (ClientHandler)" vertex="1">
+          <mxGeometry height="3092" width="174" x="815" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="GameController" vertex="1">
+          <mxGeometry height="3092" width="150" x="1221" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="GameModel" vertex="1">
+          <mxGeometry height="3092" width="150" x="1565" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-7" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=0;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="548" width="1585" x="90" y="1245" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-8" parent="QQ9txtsuBMSagwpAxoMg-7" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="20" width="1585" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-9" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="alt" vertex="1">
+          <mxGeometry height="772" width="1668" x="114" y="2141" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-10" parent="QQ9txtsuBMSagwpAxoMg-9" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="[Valid Move]" vertex="1">
+          <mxGeometry height="20" width="1638" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-11" parent="QQ9txtsuBMSagwpAxoMg-9" style="shape=line;dashed=1;whiteSpace=wrap;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;strokeColor=#B3B3B3;" value="[Invalid Move (e.g., Tile Occupied)]" vertex="1">
+          <mxGeometry height="3" width="1668" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-12" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=0;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="1120" width="1702" x="90" y="1803" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-13" parent="QQ9txtsuBMSagwpAxoMg-12" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="20" width="1702" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-14" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=0;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="494" width="1585" x="90" y="2933" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-15" parent="QQ9txtsuBMSagwpAxoMg-14" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="20" width="1585" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-16" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="alt" vertex="1">
+          <mxGeometry height="550" width="1692" x="114" y="3607" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-17" parent="QQ9txtsuBMSagwpAxoMg-16" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="[Round Ends]" vertex="1">
+          <mxGeometry height="20" width="1662" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-18" parent="QQ9txtsuBMSagwpAxoMg-16" style="shape=line;dashed=1;whiteSpace=wrap;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;strokeColor=#B3B3B3;" value="[Game Ends (Max Rounds Reached)]" vertex="1">
+          <mxGeometry height="3" width="1692" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-19" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=0;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="730" width="1726" x="90" y="3437" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-20" parent="QQ9txtsuBMSagwpAxoMg-19" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="20" width="1726" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-21" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="Enters Username (&quot;P1&quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="334" y="1347" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-22" parent="QQ9txtsuBMSagwpAxoMg-21" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-208" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-23" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="sendRequest(LoginRequest(&quot;P1&quot;))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="723" y="1401" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-24" parent="QQ9txtsuBMSagwpAxoMg-23" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="2" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-195.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-25" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="send(LoginResponse(Status: OK))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="1455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-26" parent="QQ9txtsuBMSagwpAxoMg-25" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="3" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-27" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-5" value="addPlayer(&quot;P1&quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1108" y="1509" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-28" parent="QQ9txtsuBMSagwpAxoMg-27" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="4" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-204.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-29" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-6" value="setUpGame(players)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1477" y="1611" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-30" parent="QQ9txtsuBMSagwpAxoMg-29" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="5" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-179.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-31" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="(Listener) onGameStarted(Board)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1283" y="1665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-32" parent="QQ9txtsuBMSagwpAxoMg-31" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="6" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="362.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-33" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="broadcast(GameStartedEvent)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="1719" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-34" parent="QQ9txtsuBMSagwpAxoMg-33" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="7" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-35" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-2" value="Renders Initial Board &amp; UI">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="337" y="1773" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-36" parent="QQ9txtsuBMSagwpAxoMg-35" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="8" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="194" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-37" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="send(TotemPlacementTurnEvent(&quot;P1&quot;))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="1905" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-38" parent="QQ9txtsuBMSagwpAxoMg-37" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="9" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-39" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="Clicks Offer Tile (e.g., Tile 2)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="334" y="1959" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-40" parent="QQ9txtsuBMSagwpAxoMg-39" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="10" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-208" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-41" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="sendRequest(PlaceTotemRequest(tileIndex))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="723" y="2013" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-42" parent="QQ9txtsuBMSagwpAxoMg-41" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="11" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-195.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-43" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-5" value="resolveTotemPlacement(&quot;P1&quot;, tileIndex)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1108" y="2067" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-44" parent="QQ9txtsuBMSagwpAxoMg-43" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="12" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-204.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-45" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-6" value="placeTotem(&quot;P1&quot;, tileIndex)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1477" y="2121" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-46" parent="QQ9txtsuBMSagwpAxoMg-45" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="13" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-179.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-47" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="(Listener) onBoardUpdated(NewBoard)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1283" y="2270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-48" parent="QQ9txtsuBMSagwpAxoMg-47" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="14" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="362.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-49" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="broadcast(BoardUpdatedEvent)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="2324" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-50" parent="QQ9txtsuBMSagwpAxoMg-49" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="15" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-51" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-2" value="Updates UI (Totem placed on Tile 2)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="337" y="2378" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-52" parent="QQ9txtsuBMSagwpAxoMg-51" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="16" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="194" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-53" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="(Listener) onTurnChanged(&quot;P2&quot;)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1283" y="2432" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-54" parent="QQ9txtsuBMSagwpAxoMg-53" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="17" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="362.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-55" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="send(TotemPlacementTurnEvent(&quot;P2&quot;))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="2486" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-56" parent="QQ9txtsuBMSagwpAxoMg-55" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="18" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-57" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-5" value="throws GameRuleException(ErrorCode)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1480" y="2635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-58" parent="QQ9txtsuBMSagwpAxoMg-57" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="19" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="165.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-59" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="onIllegalMove(e.getErrorCode().getMessage())">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1111" y="2737" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-60" parent="QQ9txtsuBMSagwpAxoMg-59" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="20" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="190.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-61" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="send(ErrorMessageEvent(msg))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="2839" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-62" parent="QQ9txtsuBMSagwpAxoMg-61" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="21" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-63" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-2" value="Shows Error Pop-up (Still P1&#39;s turn)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="337" y="2893" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-64" parent="QQ9txtsuBMSagwpAxoMg-63" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="22" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="194" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-65" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="send(DraftTurnEvent(&quot;P1&quot;))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="3035" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-66" parent="QQ9txtsuBMSagwpAxoMg-65" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="23" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-67" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="Selects Cards &amp; Buildings">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="334" y="3089" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-68" parent="QQ9txtsuBMSagwpAxoMg-67" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="24" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-208" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-69" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="sendRequest(DraftActionRequest(...))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="723" y="3143" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-70" parent="QQ9txtsuBMSagwpAxoMg-69" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="25" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-195.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-71" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-5" value="resolveTileDraft(&quot;P1&quot;, ...)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1108" y="3197" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-72" parent="QQ9txtsuBMSagwpAxoMg-71" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="26" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-204.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-73" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-6" value="executeDraft(...)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1477" y="3251" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-74" parent="QQ9txtsuBMSagwpAxoMg-73" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="27" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-179.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-75" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="(Listener) onBoardUpdated(NewBoard)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1283" y="3353" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-76" parent="QQ9txtsuBMSagwpAxoMg-75" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="28" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="362.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-77" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="broadcast(BoardUpdatedEvent)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="3407" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-78" parent="QQ9txtsuBMSagwpAxoMg-77" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="29" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-79" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-6" value="nextPhase() / checkPhaseProgression()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1477" y="3587" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-80" parent="QQ9txtsuBMSagwpAxoMg-79" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="30" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-179.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-81" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="(Listener) onRoundChanged(RoundNum, NewBoard)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1283" y="3736" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-82" parent="QQ9txtsuBMSagwpAxoMg-81" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="31" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="362.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-83" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="broadcast(RoundChangedEvent)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="3790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-84" parent="QQ9txtsuBMSagwpAxoMg-83" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="32" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-85" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-2" value="Animates Totem return &amp; shows New Era cards">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="337" y="3844" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-86" parent="QQ9txtsuBMSagwpAxoMg-85" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="33" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="194" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-87" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="curved=1;endArrow=block;rounded=0;" target="QQ9txtsuBMSagwpAxoMg-6" value="calculateFinalScores()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1691" y="3945" />
+              <mxPoint x="1691" y="3975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-88" parent="QQ9txtsuBMSagwpAxoMg-87" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="34" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="-57" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-89" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-4" value="(Listener) onGameOver(WinnersList, Leaderboard)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1283" y="4029" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-90" parent="QQ9txtsuBMSagwpAxoMg-89" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="35" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="362.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-91" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-3" value="broadcast(GameOverEvent)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="726" y="4083" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-92" parent="QQ9txtsuBMSagwpAxoMg-91" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="36" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="181.5" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-93" edge="1" parent="1" source="QQ9txtsuBMSagwpAxoMg-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="QQ9txtsuBMSagwpAxoMg-2" value="Shows Final Podium &amp; Leaderboard">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="337" y="4137" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-94" parent="QQ9txtsuBMSagwpAxoMg-93" style="ellipse;aspect=fixed;fillColor=#000000;align=center;fontColor=#FFFFFF;" value="37" vertex="1">
+          <mxGeometry height="14" relative="1" width="14" as="geometry">
+            <mxPoint x="194" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-95" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="PHASE 1: Login &amp; Game Setup" vertex="1">
+          <mxGeometry height="48" width="1565" x="100" y="1265" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-96" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Server waits for 2-5 players..." vertex="1">
+          <mxGeometry height="48" width="394" x="1271" y="1529" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-97" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="PHASE 2: Totem Placement (With Error Handling)" vertex="1">
+          <mxGeometry height="48" width="1565" x="100" y="1823" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-98" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Validation passes. Totem is placed." vertex="1">
+          <mxGeometry height="48" width="263" x="1509" y="2188" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-99" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Logical Security Triggered" vertex="1">
+          <mxGeometry height="48" width="201" x="1540" y="2553" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-100" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="catch(GameRuleException e)" vertex="1">
+          <mxGeometry height="48" width="220" x="1186" y="2655" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-101" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="UNICAST: Error sent ONLY to P1" vertex="1">
+          <mxGeometry height="48" width="426" x="501" y="2757" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-102" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="PHASE 3: Card Draft (Tile Resolution)" vertex="1">
+          <mxGeometry height="48" width="1565" x="100" y="2953" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-103" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="(Same alt/else validation block applies here)" vertex="1">
+          <mxGeometry height="48" width="394" x="1271" y="3271" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-104" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="PHASE 4 &amp; 5: End Round &amp; Game Over" vertex="1">
+          <mxGeometry height="48" width="1565" x="100" y="3457" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-105" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Draft queue finishes. Model advances automatically." vertex="1">
+          <mxGeometry height="48" width="394" x="1271" y="3505" as="geometry" />
+        </mxCell>
+        <mxCell id="QQ9txtsuBMSagwpAxoMg-106" parent="1" style="fillColor=#ffff88;strokeColor=#9E916F;fontColor=light-dark(#333333,#cccccc);" value="Cleans board, shifts cards, returns Totems" vertex="1">
+          <mxGeometry height="48" width="312" x="1484" y="3654" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

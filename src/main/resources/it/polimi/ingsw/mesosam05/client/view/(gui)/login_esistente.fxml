@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="15.0" prefWidth="400.0" prefHeight="450.0"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="it.polimi.ingsw.mesosam05.client.view.gui.controller.LoginController"
+      stylesheets="/(images)/style/login_style.css" styleClass="pane-sfondo">
+
+    <padding><Insets bottom="20.0" left="40.0" right="40.0" top="20.0"/></padding>
+
+    <Label text="ACCEDI ALLA LOBBY" textFill="firebrick">
+        <font><Font name="System Bold" size="26.0" /></font>
+    </Label>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="ipField" editable="false" prefWidth="120" style="-fx-background-color: #bdc3c7; -fx-text-fill: #7f8c8d;" />
+        <ComboBox fx:id="connectionTypeBox" prefWidth="130" promptText="Connessione" />
+    </HBox>
+
+    <TextField fx:id="gameField" editable="false" style="-fx-background-color: #bdc3c7; -fx-text-fill: #7f8c8d; -fx-font-weight: bold; -fx-alignment: center;" />
+
+    <TextField fx:id="usernameField" promptText="Scegli un Username" style="-fx-font-size: 14px;" />
+
+    <Label fx:id="errorLabel" textFill="RED" />
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button onAction="#handleBack" text="Indietro" prefWidth="100.0" style="-fx-background-color: #95a5a6; -fx-text-fill: white;" />
+        <Button fx:id="connectButton" onAction="#handleConnect" text="Unisciti" prefWidth="150.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold;" defaultButton="true" />
+    </HBox>
+</VBox>

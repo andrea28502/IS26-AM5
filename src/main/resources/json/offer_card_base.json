@@ -1,0 +1,18 @@
+[
+  {
+    "minPlayersRequired": 2,
+    "foodList": [1,-1]
+  },
+  {
+    "minPlayersRequired": 3,
+    "foodList": [2,0,-1]
+  },
+  {
+    "minPlayersRequired": 4,
+    "foodList": [2,0,0,-1]
+  },
+  {
+    "minPlayersRequired": 5,
+    "foodList": [3,0,0,0,-1]
+  }
+]
