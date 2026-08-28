@@ -89,7 +89,7 @@ public class GameRoom implements ModelListener {
         });
 
         // Ensure the client instance itself also listens directly to the model
-        this.model.addModelListener(client);
+        //this.model.addModelListener(client);
     }
 
     /**
@@ -259,5 +259,9 @@ public class GameRoom implements ModelListener {
                 System.err.println("Errore invio colori totem: " + e.getMessage());
             }
         }));
+    }
+
+    public void destroy() {
+        threadPool.shutdownNow();
     }
 }

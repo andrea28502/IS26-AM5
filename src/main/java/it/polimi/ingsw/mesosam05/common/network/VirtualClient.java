@@ -2,11 +2,9 @@ package it.polimi.ingsw.mesosam05.common.network;
 
 import it.polimi.ingsw.mesosam05.common.dto.BoardDTO;
 import it.polimi.ingsw.mesosam05.common.dto.PlayerDTO;
-import it.polimi.ingsw.mesosam05.server.model.interfaces.ModelListener;
-
 import java.util.List;
 
-public interface VirtualClient extends ModelListener {
+public interface VirtualClient {
 
     void onGameStarted(BoardDTO board, List<PlayerDTO> players);
 

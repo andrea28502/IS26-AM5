@@ -1,0 +1,8 @@
+Modifiche fatte:
+- sistemata la sincronizzazione nella classe CLIview aggiungendo synchronised alla firma dei metodi principali
+- nella classe GameRoom nel metodo addClient rimossa la linea this.model.addModelListener(client). prima infatti il model saltava la GameRoom e inviava i dati grezzi direttamente in rete
+  ora il flusso corretto e pulito è: GameModel -> GameRoom (taduzione in DTO) -> virtualclient -> rete RMI
+- in VirtualClient è stata tolta l'estensione extends ModelListener in quanto errore di design (un client di rete non deve eriditare i metodi del model.
+  Rimuovendolo si separa correttamente il lato rete dal lato logica
+- modifica di GameRoom e ServerHub: quando una partita finisce o tutti si disconnettono la stanza veniva cancellata ma il threadpool girava a vuoto per sempre
+  activeRooms.get(gameName).destroy() spegne i thread

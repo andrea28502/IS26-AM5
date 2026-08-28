@@ -153,7 +153,10 @@ public class ServerHub {
      * @param gameName The unique identifier of the game to remove.
      */
     public synchronized void removeEmptyRoom(String gameName) {
-        activeRooms.remove(gameName);
+        if (activeRooms.containsKey(gameName)) {
+            activeRooms.get(gameName).destroy(); // Spegne i thread!
+            activeRooms.remove(gameName);
+        }
         System.out.println("🧹 HUB: Stanza '" + gameName + "' chiusa e rimossa dalla RAM per inattività.");
     }
 
