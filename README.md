@@ -1,4 +1,5 @@
 Avvio del gioco
+
 Il file .jar è unico in quanto si possono far partire Server e TUI  dallo stesso file
 
 Istruzioni per l'avvio:
