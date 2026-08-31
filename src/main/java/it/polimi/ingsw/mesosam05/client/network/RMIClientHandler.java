@@ -27,7 +27,7 @@ public class RMIClientHandler extends UnicastRemoteObject implements VirtualClie
     /**
      * Constructs a new RMI client handler and exports it to the RMI runtime.
      *
-     * @param view The {@link View} (CLI or GUI) responsible for rendering the game state and showing messages.
+     * @param view The {@link View} responsible for rendering the game state and showing messages.
      * @throws RemoteException If the object cannot be exported to the RMI runtime.
      */
     public RMIClientHandler(View view) throws RemoteException {

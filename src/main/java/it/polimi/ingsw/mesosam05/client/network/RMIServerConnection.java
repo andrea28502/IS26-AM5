@@ -28,7 +28,7 @@ public class RMIServerConnection implements ServerConnection {
      *
      * @param ip   The IP address of the machine hosting the RMI Registry.
      * @param port The port number on which the RMI Registry is listening (typically 1099).
-     * @param view The client's {@link View} (CLI or GUI) used to handle asynchronous callbacks.
+     * @param view The client's {@link View} used to handle asynchronous callbacks.
      * @throws Exception If the registry cannot be located, or if the "MesosServer" object is not bound.
      */
     public RMIServerConnection(String ip, int port, View view) throws Exception {

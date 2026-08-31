@@ -10,7 +10,7 @@ import java.util.List;
  * Base class representing the User Interface (UI) of the client application.
  * <p>
  * This class acts as the foundational blueprint for specific UI implementations
- * (such as CLI or GUI). It exposes a set of empty or default methods that serve
+ * (such as the CLI). It exposes a set of empty or default methods that serve
  * as callback hooks. The network handlers invoke these methods to push asynchronous
  * server events (state changes, turn notifications, errors) to the client, following
  * an Observer-like pattern.

@@ -21,9 +21,8 @@ import java.util.List;
  * <br>
  * <b>Architectural Highlights:</b>
  * <ul>
- * <li><b>Persistence Ready:</b> It implements {@link Serializable} and uses Jackson annotations
- * ({@code @JsonIgnoreProperties}) to ensure the board state can be safely serialized to disk
- * for server crash recovery without breaking on missing or updated fields.</li>
+ * <li><b>Network Ready: It implements Serializable and uses Jackson annotations to ensure the board state can be safely
+ * serialized and transmitted over the network without breaking on missing or updated fields.</li>
  * <li><b>Unified State Management:</b> By concentrating all board mutations (drafting, shifting,
  * clearing) here, it ensures that when the controller triggers a change, the model remains strictly consistent.</li>
  * </ul>

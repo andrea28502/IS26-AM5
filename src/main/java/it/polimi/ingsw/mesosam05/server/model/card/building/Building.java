@@ -20,7 +20,7 @@ import java.io.Serializable;
  * <li><b>Polymorphism:</b> Overrides the {@link #getAcquiredBy(Player, Board)} method to enforce
  * building-specific acquisition rules (like applying discounts and checking food balances).</li>
  * <li><b>Serialization Strategy:</b> The complex behavioral {@code effect} is marked with
- * {@code @JsonIgnore} to prevent the persistence engine from trying to serialize behavioral logic.</li>
+ * {@code @JsonIgnore} to prevent the network serializer from trying to serialize behavioral logic.</li>
  * </ul>
  * </p>
  *
@@ -65,7 +65,7 @@ public class Building extends Card implements Serializable {
 
     /**
      * The specific mechanical effect tied to this building.
-     * Ignored during JSON serialization to maintain a clean data-only backup schema.
+     * Ignored during JSON serialization to maintain a clean data-only network payload.
      */
     @JsonIgnore
     private BuildingEffect effect;
@@ -74,7 +74,7 @@ public class Building extends Card implements Serializable {
      * Default empty constructor.
      * <p>
      * <b>Important:</b> Required by the Jackson JSON parsing library to instantiate
-     * the object before dynamically populating its fields during server recovery.
+     * the object before dynamically populating its fields during deck loading.
      * </p>
      */
     public Building(){}

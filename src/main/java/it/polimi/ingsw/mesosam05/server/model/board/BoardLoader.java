@@ -15,8 +15,7 @@ import java.util.List;
  * <p>
  * This class implements a <b>Data-Driven Design</b> approach. Instead of hardcoding the available
  * offer tiles and food bonuses based on the player count, it reads these configurations dynamically
- * from external JSON resources (using the Jackson library). This scales the board correctly
- * whether there are 2, 3, 4, or 5 players in the lobby.
+ * from external JSON resources (using the Jackson library). This sets up the board correctly for a 2-player game.
  * </p>
  */
 public class BoardLoader implements Serializable {

@@ -21,7 +21,7 @@ import java.util.List;
  * To prevent catastrophic infinite recursion during JSON serialization (Board contains OfferTile,
  * OfferTile contains Player, Player contains Tribe, Tribe contains etc.), this class employs a
  * <b>Foreign Key Pattern</b>. The actual {@link Player} reference is masked from Jackson using
- * {@code @JsonIgnore}. Instead, the persistence layer only saves the {@code totemOwnerName} (a lightweight String).
+ * {@code @JsonIgnore}. Instead, the network serializer only sends the {@code totemOwnerName} (a lightweight String).
  * </p>
  */
 public class OfferTile implements ModelInterface, Serializable {
@@ -35,7 +35,7 @@ public class OfferTile implements ModelInterface, Serializable {
 
     /**
      * The unique identifier (foreign key) of the occupying player.
-     * This is the field actually serialized to the JSON backup file.
+     * This is the field actually serialized and sent over the network.
      */
     private String totemOwnerName = null;
 
