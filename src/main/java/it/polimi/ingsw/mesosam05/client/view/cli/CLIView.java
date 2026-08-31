@@ -174,22 +174,18 @@ public class CLIView extends View {
     }
 
     /**
-     * Handles a critical network failure by notifying the user that the server has disconnected.
-     * <p>
-     * It explains the server's persistence mechanism (allowing the user to reconnect later)
-     * before safely terminating the client application.
-     * </p>
+     * Handles a critical network failure by notifying the user that the server has disconnected
+     * and safely terminating the client application.
      */
+
     @Override
     public void printDisconesionError(){
-        while(true){
             System.out.println("\n==================================");
             System.out.println("      ❌ CONNESSIONE PERSA ❌     ");
             System.out.println("==================================");
             System.out.println("Siamo spiacenti ma il server è momentaneamente fuori uso...");
-            System.out.println("Quando verrà ripristinato potrai riaprire il gioco, riconnetterti");
-            System.out.println("con lo stesso username e riprendere la partita da dove eri rimasto.\n");
+            System.out.println("La partita è terminata.\n");
             System.exit(0);
-        }
+
     }
 }

@@ -140,12 +140,10 @@ public class CLIViewSupp {
         if (upper.contains("GATHERER")) return "♣";
         if (upper.contains("HUNTER")) return "»";
         if (upper.contains("BUILDER")) return "■";
-        if (upper.contains("INVENTOR")) return "☼";
-        if (upper.contains("ARTIST")) return "§";
+
 
         if (upper.contains("HUNTING")) return "X";
         if (upper.contains("RITUAL")) return "Δ";
-        if (upper.contains("PAINTING")) return "~";
         if (upper.contains("SUSTENANCE")) return "o";
 
         return "[B]";
@@ -163,10 +161,6 @@ public class CLIViewSupp {
         for (it.polimi.ingsw.mesosam05.common.enumfile.IconType icon : icons) {
             if (icon.name().equals("SHAMANICON")) sb.append("*");
             else if (icon.name().equals("HUNTERICON")) sb.append("+");
-            else if (icon.name().startsWith("INVENTOR")) {
-                String num = icon.name().replace("INVENTOR", "");
-                sb.append("[#").append(num).append("]");
-            }
         }
         return sb.length() > 0 ? " " + sb.toString() : "";
     }
@@ -195,7 +189,6 @@ public class CLIViewSupp {
         System.out.println("  • Sostentamento: Paga 1 Cibo per ogni Personaggio (non Edifici). Se non puoi pagare perdi PP. (I Raccoglitori scontano 3 Cibo).");
         System.out.println("  • Caccia: Ottieni 1 Cibo e i PP indicati per ogni Cacciatore.");
         System.out.println("  • Rituale: Chi ha più icone Sciamano ottiene PP, chi ne ha meno li perde.");
-        System.out.println("  • Pitture: Pochi Artisti = perdita di PP. Abbastanza Artisti = +PP moltiplicato per il numero di Artisti.");
 
         System.out.println("  ➤ EDIFICI");
         System.out.println("  Si pagano in Cibo (i Costruttori ne riducono il costo).");
@@ -203,8 +196,6 @@ public class CLIViewSupp {
 
         System.out.println("  ➤ CALCOLO PUNTI PRESTIGIO (PP) FINALI");
         System.out.println("  • Costruttori: Forniscono i PP stampati sulla carta.");
-        System.out.println("  • Inventori: (Numero totale di Inventori) moltiplicato per (Numero di icone Invenzione diverse).");
-        System.out.println("  • Artisti: 10 PP per ogni COPPIA di Artisti.");
         System.out.println("  • Edifici: PP fissi stampati sulle carte + bonus di fine partita.");
         printSeparator();
     }
@@ -282,7 +273,7 @@ public class CLIViewSupp {
             return;
         }
 
-        int builders = 0, shamans = 0, hunters = 0, gatherers = 0, inventors = 0, artists = 0, buildings = 0;
+        int builders = 0, shamans = 0, hunters = 0, gatherers = 0, buildings = 0;
 
         // Categorize and count the opponent's cards
         for (CardDTO c : target.getCards()) {
@@ -292,14 +283,11 @@ public class CLIViewSupp {
             else if (t.contains("SCIAMANO")) shamans++;
             else if (t.contains("CACCIATORE")) hunters++;
             else if (t.contains("RACCOGLITORE")) gatherers++;
-            else if (t.contains("INVENTORE")) inventors++;
-            else if (t.contains("ARTISTA")) artists++;
         }
 
         System.out.println("\n📊 --- STATISTICHE: " + target.getNickname().toUpperCase() + " --- 📊");
         System.out.println("  Risorse : " + target.getScore() + " Punti Prestigio | " + target.getFood() + " Cibo");
         System.out.println("  Tribù   : " + shamans + " Sciamani (Ψ) | " + hunters + " Cacciatori (») | " + gatherers + " Raccoglitori (♣)");
-        System.out.println("            " + builders + " Costruttori (■) | " + inventors + " Inventori (☼) | " + artists + " Artisti (§)");
         System.out.println("  Edifici : " + buildings + " costruiti");
         printSeparator();
     }

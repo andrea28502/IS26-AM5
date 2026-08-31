@@ -35,7 +35,6 @@ public class GameRoom implements ModelListener {
 
     private final GameModel model;
     private final GameController controller;
-    private final String gameName;
     private final ServerHub hub;
 
     // Maps a player's username to their chosen totem color during the lobby phase.
@@ -46,13 +45,11 @@ public class GameRoom implements ModelListener {
      *
      * @param model      The game logic model.
      * @param controller The game controller handling rules and mutations.
-     * @param gameName   The unique identifier for this lobby.
      * @param hub        The central server hub managing all rooms.
      */
-    public GameRoom(GameModel model, GameController controller, String gameName, ServerHub hub) {
+    public GameRoom(GameModel model, GameController controller, ServerHub hub) {
         this.model = model;
         this.controller = controller;
-        this.gameName = gameName;
         this.hub = hub;
 
         // Register this room to listen to core model changes.
@@ -190,10 +187,6 @@ public class GameRoom implements ModelListener {
         return this.controller;
     }
 
-    public String getGameName() {
-        return this.gameName;
-    }
-
     public int getPlayerCount() {
         return this.clients.size();
     }
@@ -227,7 +220,7 @@ public class GameRoom implements ModelListener {
         clients.values().forEach(c -> threadPool.submit(() ->
                 c.showErrorMessage("🛑 Un giocatore si è disconnesso. La partita è terminata.")
         ));
-        hub.removeEmptyRoom(this.gameName);
+        hub.removeEmptyRoom();
     }
 
     /**
@@ -243,7 +236,7 @@ public class GameRoom implements ModelListener {
         }
 
         playerTotemColors.put(username, color);
-        System.out.println("🎨 [" + gameName + "] L'utente '" + username + "' ha bloccato il totem " + color);
+        System.out.println("🎨L'utente '" + username + "' ha bloccato il totem " + color);
 
         broadcastTotemColors();
     }

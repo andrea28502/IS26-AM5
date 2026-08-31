@@ -13,20 +13,18 @@ import java.util.List;
 public interface ServerConnection {
 
     /**
-     * Sends a request to the server to either create a new game lobby or join an existing one.
+     * Sends a request to the server to join the single game instance.
      *
      * @param username The desired username for the player.
-     * @param gameName The name of the lobby to join or create.
-     * @param isNew    {@code true} to request the creation of a new lobby, {@code false} to join an existing one.
-     * @throws Exception If the server rejects the request (e.g., duplicate username, full lobby) or if a network error occurs.
+     * @throws Exception If the server rejects the request (e.g., duplicate username, server full) or if a network error occurs.
      */
-    void joinOrCreateGame(String username, String gameName, boolean isNew) throws Exception;
+    void joinOrCreateGame(String username) throws Exception;
 
     /**
-     * Requests the server to start the game for the current lobby.
+     * Requests the server to start the game.
      * <p>
-     * Typically, this command is only accepted if the lobby has reached the minimum required number
-     * of players and is issued by a valid player within that lobby.
+     * Typically, this command is only accepted if the game has reached the minimum required number
+     * of players (2) and is issued by a valid player.
      * </p>
      *
      * @param username The username of the player issuing the start command.
@@ -63,11 +61,4 @@ public interface ServerConnection {
      */
     void chooseTotemColor(String username, String color) throws Exception;
 
-    /**
-     * Retrieves a list of currently active and joinable game lobbies from the server.
-     *
-     * @return A {@link List} of strings, where each string represents the name of an available room.
-     * @throws Exception If a network error occurs while fetching the active rooms from the server.
-     */
-    List<String> getAvailableRooms() throws Exception;
 }

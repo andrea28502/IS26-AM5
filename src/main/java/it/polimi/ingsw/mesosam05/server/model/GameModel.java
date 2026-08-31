@@ -52,15 +52,8 @@ public class GameModel implements ModelInterface, Serializable {
         this.buildingDeck = new BuildingDeck();
         this.turnManager = new TurnManager();
         this.turnManager.initializeFirstPlayer(players);
-        for (int i = 0; i < players.size(); i++) {
-            if (i == 0) {
-                players.get(i).modifyFood(2, 0); // 1° giocatore: 2 cibo
-            } else if (i == 1 || i == 2) {
-                players.get(i).modifyFood(3, 0); // 2° e 3° giocatore: 3 cibo
-            } else if (i == 3 || i == 4) {
-                players.get(i).modifyFood(4, 0); // 4° e 5° giocatore: 4 cibo
-            }
-        }
+        players.get(0).modifyFood(2, 0);
+        players.get(1).modifyFood(3, 0);
         try {
 
             this.buildingDeck.buildDeck(players.size());
@@ -94,7 +87,7 @@ public class GameModel implements ModelInterface, Serializable {
             notifyGameStarted();
             notifyTurnChanged(getCurrentPlayer());
         } catch (IllegalArgumentException e) {
-            notifyIllegalMove("Players must be between 2 and 5, actual : " + players.size());
+            notifyIllegalMove("Players must be exactly 2, actual : " + players.size());
         }
         //notifyTurnChanged(turnManager.getCurrentPlayer());
     }
@@ -127,7 +120,7 @@ public class GameModel implements ModelInterface, Serializable {
     }
 
     /**
-     * Transitions to the next player and triggers state saving.
+     * Transitions to the next player.
      *
      * @param gamePhase The current round type/phase.
      */
@@ -356,7 +349,7 @@ public class GameModel implements ModelInterface, Serializable {
     }
 
     /**
-     * Notifies listeners that the game is over and cleans up persistent data.
+     * Notifies listeners that the game is over.
      */
     public void notifyGameOver() {
         List<Player> winners = calculateFinalScore();

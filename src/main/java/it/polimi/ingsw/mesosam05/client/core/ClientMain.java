@@ -28,7 +28,7 @@ public class ClientMain {
      * It performs the following sequential operations:
      * 1. Detects and exposes the real LAN IP address for RMI connections.
      * 2. Initializes the CLI view and input scanner.
-     * 3. Delegates network setup and lobby joining to the bootstrapper.
+     * 3. Delegates network setup and username registration to the bootstrapper.
      * 4. Enters an infinite loop to parse and execute game commands (e.g., START, TOTEM, DRAFT).
      * </p>
      *

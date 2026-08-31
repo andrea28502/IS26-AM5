@@ -6,3 +6,4 @@ Modifiche fatte:
   Rimuovendolo si separa correttamente il lato rete dal lato logica
 - modifica di GameRoom e ServerHub: quando una partita finisce o tutti si disconnettono la stanza veniva cancellata ma il threadpool girava a vuoto per sempre
   activeRooms.get(gameName).destroy() spegne i thread
+- modifica di serverHub --> rimosse le partite multiple

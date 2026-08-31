@@ -92,10 +92,11 @@ public class Deck implements Serializable {
      *
      * @param players The number of players in the game.
      * @return The constructed deck instance.
-     * @throws IllegalArgumentException If the number of players is not between 2 and 5.
+     * @throws GameRuleException If the number of players is not 2.
      */
+
     public Deck buildDeck(int players) throws IllegalArgumentException {
-        if (players < 2 || players > 5) {
+        if (players != 2) {
             throw new GameRuleException(GameErrorCode.INVALID_PLAYER_COUNT);
         }
 

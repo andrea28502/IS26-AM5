@@ -40,24 +40,22 @@ public class RMIServerHandler extends UnicastRemoteObject implements VirtualServ
     }
 
     /**
-     * Processes a client's request to join an existing lobby or create a new one.
+     * Processes a client's request to join the single game lobby.
      * <p>
      * Wraps the remote client callback ({@code VirtualClientRMI}) inside a protocol-agnostic
      * {@link RMIClientAdapter} before passing it to the central hub.
      * </p>
      *
      * @param username       The requested player username.
-     * @param gameName       The target lobby name.
-     * @param isNewGame      {@code true} if creating a new lobby, {@code false} if joining an existing one.
      * @param clientCallback The remote RMI reference allowing the server to push updates to the client.
      * @throws RemoteException If the underlying network connection fails or if lobby constraints are violated.
      */
     @Override
-    public void joinOrCreateGame(String username, String gameName, boolean isNewGame, VirtualClientRMI clientCallback) throws RemoteException {
+    public void joinOrCreateGame(String username, VirtualClientRMI clientCallback) throws RemoteException {
         try {
             RMIClientAdapter adapter = new RMIClientAdapter(clientCallback);
-            hub.joinOrCreateGame(username, gameName, isNewGame, adapter);
-            System.out.println("✅ Utente " + username + " entrato nella stanza '" + gameName + "' (RMI).");
+            hub.joinOrCreateGame(username, adapter);
+            System.out.println("✅ Utente " + username + " entrato nella partita (RMI).");
         } catch (Exception e) {
             throw new RemoteException(e.getMessage());
         }
@@ -163,16 +161,5 @@ public class RMIServerHandler extends UnicastRemoteObject implements VirtualServ
         if (room != null) {
             room.sendError(username, message);
         }
-    }
-
-    /**
-     * Retrieves a list of all currently active and joinable game rooms.
-     *
-     * @return A list of room names as Strings.
-     * @throws RemoteException If a network error occurs.
-     */
-    @Override
-    public List<String> getAvailableRooms() throws RemoteException {
-        return hub.getAvailableRooms();
     }
 }

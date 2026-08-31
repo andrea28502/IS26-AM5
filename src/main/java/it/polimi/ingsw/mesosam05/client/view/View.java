@@ -22,6 +22,7 @@ public class View {
      * The registered username of the player running this client instance.
      * Used by child classes to filter personal data or highlight the player's own statistics.
      */
+
     protected String myUsername;
 
     /**

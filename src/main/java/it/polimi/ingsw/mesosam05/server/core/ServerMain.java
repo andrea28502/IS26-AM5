@@ -88,12 +88,12 @@ public class ServerMain {
      * <p>
      * This acts as an automated discovery responder. When a client broadcasts the string
      * {@code "MESOS_DISCOVER"} across the LAN, this thread intercepts the packet and replies
-     * with an acknowledgment ({@code "MESOS_SERVER_HERE"}) along with a serialized list of
-     * currently active game rooms. This allows clients to populate their lobby browsers dynamically.
+     * with an acknowledgment ({@code "MESOS_SERVER_HERE"}) to notify the client that this server is active.
      * </p>
      *
-     * @param hub The central {@link ServerHub} used to fetch the list of active games.
+     * @param hub The central {@link ServerHub} instance.
      */
+
     private static void startDiscoveryResponder(ServerHub hub) {
         new Thread(() -> {
             try (DatagramSocket socket = new DatagramSocket(8888)) {
@@ -105,8 +105,7 @@ public class ServerMain {
                     String request = new String(packet.getData(), 0, packet.getLength());
                     if (request.equals("MESOS_DISCOVER")) {
                         // Fetch active rooms and format the reply string
-                        String activeGames = String.join(",", hub.getActiveGames());
-                        String replyMessage = "MESOS_SERVER_HERE|" + activeGames;
+                        String replyMessage = "MESOS_SERVER_HERE|";
 
                         byte[] reply = replyMessage.getBytes();
                         DatagramPacket replyPacket = new DatagramPacket(reply, reply.length, packet.getAddress(), packet.getPort());

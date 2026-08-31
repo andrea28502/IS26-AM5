@@ -38,7 +38,7 @@ public class RMIServerConnection implements ServerConnection {
     }
 
     /**
-     * Requests the server to join an existing game lobby or create a new one.
+     * Requests the server to join the game session.
      * <p>
      * This method also initializes the bidirectional communication channel by creating an
      * {@link RMIClientHandler} (the callback object), passing it to the server, and starting
@@ -46,17 +46,16 @@ public class RMIServerConnection implements ServerConnection {
      * </p>
      *
      * @param username The chosen username for the player.
-     * @param gameName The name of the lobby to join or create.
-     * @param isNew    {@code true} if the player wants to create a new lobby, {@code false} to join an existing one.
-     * @throws Exception If the server rejects the request (e.g., username taken, lobby full) or if a network error occurs.
+     * @throws Exception If the server rejects the request (e.g., username taken, game full) or if a network error occurs.
      */
+
     @Override
-    public void joinOrCreateGame(String username, String gameName, boolean isNew) throws Exception {
+    public void joinOrCreateGame(String username) throws Exception {
         // Create the RMI callback and pass it to the server
         RMIClientHandler clientCallback = new RMIClientHandler(view);
 
         // Call the new method of the RMI Hub
-        serverStub.joinOrCreateGame(username, gameName, isNew, clientCallback);
+        serverStub.joinOrCreateGame(username, clientCallback);
 
         // Start the heartbeat to monitor connection health
         clientCallback.startHeartBeat(serverStub);
@@ -110,20 +109,5 @@ public class RMIServerConnection implements ServerConnection {
     public void chooseTotemColor(String username, String color) throws Exception {
         serverStub.chooseTotemColor(username, color);
     }
-
-    /**
-     * Retrieves a list of currently available lobbies/rooms from the server.
-     *
-     * @return A {@link List} of strings, where each string represents the name of an available game lobby.
-     * @throws Exception If an RMI error occurs while fetching the rooms from the remote stub.
-     */
-    @Override
-    public List<String> getAvailableRooms() throws Exception {
-        try {
-            // serverStub is the remote interface obtained from the RMI Registry
-            return this.serverStub.getAvailableRooms();
-        } catch (Exception e) {
-            throw new Exception("Errore RMI durante il recupero delle stanze: " + e.getMessage());
-        }
-    }
 }
+

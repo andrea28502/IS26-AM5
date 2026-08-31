@@ -4,5 +4,4 @@ public enum RoundType {
     PLACE_TOTEM,
     RESOLVE_DRAFT,
     SCORE_CALCULATION,
-    OFFLINE_MOVE
 }

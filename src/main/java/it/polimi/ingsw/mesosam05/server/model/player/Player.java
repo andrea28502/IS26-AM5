@@ -7,7 +7,7 @@ import java.io.Serializable;
 
 /**
  * Represents a player in the game, managing their resources, prestige points,
- * tribe composition, and connection status.
+ * and tribe composition.
  */
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class Player implements Serializable {
@@ -16,7 +16,6 @@ public class Player implements Serializable {
     private int food;
     private PlayerColor color;
     private Tribe tribe;
-    private boolean online = true;
 
     /**
      * Default constructor for serialization.
@@ -127,23 +126,6 @@ public class Player implements Serializable {
         this.tribe = tribe;
     }
 
-    /**
-     * Checks if the player is currently online.
-     *
-     * @return True if online, false otherwise.
-     */
-    public boolean isOnline() {
-        return online;
-    }
-
-    /**
-     * Sets the player's online status.
-     *
-     * @param online The online status to set.
-     */
-    public void setOnline(boolean online) {
-        this.online = online;
-    }
 
     /**
      * Modifies the player's food resources. If the modification results in a negative value,

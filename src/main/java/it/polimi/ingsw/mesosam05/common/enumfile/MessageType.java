@@ -21,6 +21,5 @@ public enum MessageType {
     START_GAME,
     PLACE_TOTEM,
     RESOLVE_DRAFT,
-    CHOOSE_TOTEM_COLOR,
-    GET_AVAILABLE_ROOMS,
+    CHOOSE_TOTEM_COLOR
 }
