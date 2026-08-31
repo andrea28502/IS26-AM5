@@ -46,6 +46,9 @@ public class GameModel implements ModelInterface, Serializable {
      */
     @Override
     public void setUpGame(List<Player> players) {
+        if (players == null || players.size() != 2) {
+            throw new GameRuleException(GameErrorCode.INVALID_PLAYER_COUNT);
+        }
         this.players = players;
         this.deck = new Deck();
         this.board = new Board();
@@ -54,6 +57,7 @@ public class GameModel implements ModelInterface, Serializable {
         this.turnManager.initializeFirstPlayer(players);
         players.get(0).modifyFood(2, 0);
         players.get(1).modifyFood(3, 0);
+
         try {
 
             this.buildingDeck.buildDeck(players.size());
